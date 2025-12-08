@@ -5,3 +5,8 @@
 
 const prompt = require('prompt-sync')();
 
+let numero =parseInt(prompt("Ingresá un número entero: "));
+let par = (numero % 2 === 0);
+let mensaje = (numero = par) ? "El número que ingresaste es par" : "El número que ingresaste es impar" ;
+console.log(mensaje);
+

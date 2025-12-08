@@ -5,3 +5,9 @@
 
 const prompt = require('prompt-sync')();
 
+let numeroUsuario = prompt("Ingresá un número positivo: ");
+console.log("  Comencemos el conteo!!  ");
+for (let i = 1; i <=numeroUsuario ; i++){
+       console.log(i + ".");
+}
+console.log("Llegamos a tu número!! ");
