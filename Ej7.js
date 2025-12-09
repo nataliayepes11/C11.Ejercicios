@@ -7,3 +7,24 @@
 
 const prompt = require('prompt-sync')();
 
+let numero1 = parseInt(prompt("Ingrese un número: "));
+let numero2 = parseInt(prompt("Ingrese un segundo número: "));
+let operacion = (prompt("Ingrese una operación matemática (Ej. + ; - ; * ; / ): "));
+
+switch (operacion) {
+    case '+':
+        console.log("El resultado es: " + (numero1 + numero2));
+        break;
+    case '-':
+        console.log("El resultado es: " + (numero1 - numero2));
+        break;
+    case '*':
+        console.log("El resultado es: " + (numero1 * numero2));
+        break;
+    case '/':
+        console.log("El resultado es: " + (numero1 / numero2));
+        break;
+    default:
+        console.log("Error: Operación inválida");
+        break;
+}

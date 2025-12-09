@@ -7,3 +7,14 @@
 
 const prompt = require('prompt-sync')();
 
+let numeroInicial =parseInt(prompt("Ingresá un primer número (que sea entero): "));
+let numeroFinal =parseInt(prompt("Ingresá un segundo número (que sea entero): "));
+
+
+let mensaje = (numeroFinal < numeroInicial) ? "Valores inválidos, el primer número tiene que ser menor al segundo!" : " Veamos todos los números pares que hay entre los número que ingresaste!! ";
+console.log(mensaje);
+
+
+for (let i = numeroInicial; i <= numeroFinal; i++){
+      i % 2 === 0 && console.log(i);
+};

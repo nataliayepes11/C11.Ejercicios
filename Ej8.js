@@ -5,3 +5,10 @@
 
 const prompt = require('prompt-sync')();
 
+let numero = parseInt(prompt("Ingrese un número entero positivo: "));
+    console.log("------ Veamos todos los múltiplos que tiene del 1 al 100 -----");
+
+for (let i = 1; numero * i <= 100; i++){
+    console.log(`${numero} x ${i} = ${numero * i}`);
+}
+    console.log(" Hemos terminado! ");

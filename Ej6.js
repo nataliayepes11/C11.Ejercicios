@@ -4,3 +4,12 @@
 // Usa un ciclo for.
 
 const prompt = require('prompt-sync')();
+
+let numero = prompt("Ingresá tu número: ");
+
+console.log(" --- Tabla del " + numero + " ---");
+
+for (let i = 1; i <=10; i++){
+          console.log(numero + "x" + i + " = " +(numero * i));
+}
+console.log("--- A estudiar la tabla del " + numero + " ---");

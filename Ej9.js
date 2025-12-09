@@ -6,3 +6,10 @@
 
 const prompt = require('prompt-sync')();
 
+console.log("Cuenta regresiva para el lanzamiento...");
+
+for (let i = 10; i >=0; i--){
+    console.log(i);
+}
+
+console.log("¡Despegue!");
