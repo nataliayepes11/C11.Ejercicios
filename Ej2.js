@@ -17,7 +17,7 @@ switch (color) {
     console.log("Alto, no puedes avanzar.");
 break; 
     case 'amarillo':
-    console.log("Precausión, prepárate para avanzar.");
+    console.log("Precaución, prepárate para avanzar.");
 break;
     case 'verde':
     console.log("Avanza con seguridad.");
